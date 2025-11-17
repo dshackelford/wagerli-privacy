@@ -1,0 +1,57 @@
+Wagerli Privacy Policy
+
+Last Updated: November 16, 2025
+
+Wagerli (“we,” “our,” or “us”) provides a mobile application that allows users to create and participate in friendly wagers with their contacts. We are committed to protecting your privacy and handling your data responsibly.
+
+1. Information We Collect
+We collect the following information to operate Wagerli:
+
+Personal Information Provided by You
+- Name
+- Email Address
+- Phone Number
+
+Contacts Information
+With your permission, we may access your contacts to help you invite friends and include them in wagers. Only the names, phone numbers, and email addresses you choose to use inside the app are processed.
+We do not upload or store your entire contact list automatically.
+
+2. How We Use Your Information
+We use your information solely to:
+- Create and manage your Wagerli account
+- Enable you to create wagers and invite friends
+- Facilitate notifications, reminders, and secure access
+- Improve app functionality and ensure proper operation
+
+We do not use your data for advertising, tracking, or analytics beyond what is necessary for the core function of the app.
+
+3. How We Share Your Information
+We do not sell or rent your data to anyone.
+
+We only share data in these limited cases:
+- With friends you explicitly include in a wager
+- With service providers such as Firebase Authentication and Firestore
+- If required by law
+
+We do not share your full contact list with anyone.
+
+4. Data Storage and Security
+We store your data securely using reputable third-party providers. We implement reasonable measures to protect your data from unauthorized access, alteration, or loss.
+
+5. Your Choices and Controls
+You may:
+- Update or delete your personal information
+- Request deletion of your account
+- Revoke contact access at any time through device settings
+
+Removing contact access may limit functionality.
+
+6. Children’s Privacy
+Wagerli is not intended for users under 13. We do not knowingly collect children’s data.
+
+7. Changes to This Policy
+We may update this Privacy Policy. Material changes will be communicated within the app.
+
+8. Contact Us
+Email: djshackx@gmail.com
+Website: https://github.com/dshackelford
